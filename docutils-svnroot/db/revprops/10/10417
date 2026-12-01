@@ -1,0 +1,16 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-01T21:31:56.806087Z
+K 7
+svn:log
+V 170
+LaTeX writer: Escape {, } and ^ in reference URIs.
+
+Make the argument of `\url` or `\href` safe instead of reporting
+an error for unbalanced braces and double circumflex.
+END
