@@ -1,0 +1,15 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-17T23:27:20.501642Z
+K 7
+svn:log
+V 94
+HTML writers: Encode fallback video URI.
+
+Fixes vulnerability reported by Whitefield Chartier.
+END

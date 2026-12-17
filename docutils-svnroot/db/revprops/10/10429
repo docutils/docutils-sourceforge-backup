@@ -1,0 +1,17 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-17T23:27:54.232071Z
+K 7
+svn:log
+V 233
+Improve feedback when importing parser, reader, or writer.
+
+Check, whether the imported module defines a `Parser`, `Reader`, or `Writer`
+class that derives from the respective Docutils component's base class.
+Report an error, if not.
+END

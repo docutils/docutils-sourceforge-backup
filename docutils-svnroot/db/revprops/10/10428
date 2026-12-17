@@ -1,0 +1,22 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-17T23:27:40.196991Z
+K 7
+svn:log
+V 454
+Postpone validation of "include" directive option "parser".
+
+The "include" directive now checks the "file_insertion_enabled" setting
+before the "parser" directive option (which may import a custom parser module)
+to prevent accidential (or malicious) loading of a module with side effects.
+
+The `parsers.rst.directives.parser_name()` option validating function is
+no longer used and deprecated.
+
+Thanks to William Woodruf for reporting this vulnerability.
+END
