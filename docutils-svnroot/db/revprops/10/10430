@@ -1,0 +1,17 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-19T22:19:13.733080Z
+K 7
+svn:log
+V 115
+Documentation update.
+
+Document vulnerabilites in Docutils up to 0.23.
+
+Drop abandoned projects from the link list.
+END

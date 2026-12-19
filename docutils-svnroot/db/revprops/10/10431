@@ -1,0 +1,18 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-19T22:19:22.034661Z
+K 7
+svn:log
+V 264
+Make `DependencyList.close()` idempotent.
+
+Calling `close()` on an already closed `DependencyList` not simple does nothing
+(similar to Python file objects) instead of raising an error.
+
+Based on a PR by armorbreak001 (https://github.com/docutils/docutils/pull/15).
+END
