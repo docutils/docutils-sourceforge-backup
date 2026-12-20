@@ -1,0 +1,16 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-20T11:24:52.287330Z
+K 7
+svn:log
+V 142
+Fix `ViewList.trim_end()` deleting all data.
+
+Thanks to Kadir Can Ozden for the report and patch.
+https://github.com/docutils/docutils/pull/12
+END

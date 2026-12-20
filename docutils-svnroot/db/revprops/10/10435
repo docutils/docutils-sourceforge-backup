@@ -1,0 +1,17 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-20T11:32:44.433710Z
+K 7
+svn:log
+V 202
+Fix HISTORY log entry of last commit.
+
+``statemachine.ViewList.trim_end()`` defaults to
+``statemachine.ViewList.trim_end(1)`` while the bug was
+in the behaviour of ``statemachine.ViewList.trim_end(0)``.
+END
