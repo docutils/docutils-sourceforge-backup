@@ -1,0 +1,15 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-20T10:20:45.344944Z
+K 7
+svn:log
+V 135
+Credit "bysiber" for the original PR leading to [r10431].
+
+(PR 15 is a 100% duplicate of https://github.com/docutils/docutils/pull/13.)
+END

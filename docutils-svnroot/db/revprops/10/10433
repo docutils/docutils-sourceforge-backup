@@ -1,0 +1,16 @@
+K 10
+svn:author
+V 5
+milde
+K 8
+svn:date
+V 27
+2026-12-20T10:20:54.108944Z
+K 7
+svn:log
+V 163
+Avoid bare "except"s.
+
+Replace `except:` with `except Exception:` in catchall expressions.
+Closes https://github.com/docutils/docutils/pull/14 by "haosenwang1018".
+END
